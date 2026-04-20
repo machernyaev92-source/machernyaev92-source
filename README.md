@@ -1,4 +1,4 @@
-## Hi there 👋
+## Фронтенд разработка
 
 <!--
 **machernyaev92-source/machernyaev92-source** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
